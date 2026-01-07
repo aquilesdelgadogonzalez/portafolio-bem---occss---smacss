@@ -1,0 +1,120 @@
+/* Base*/
+
+* {
+    border: 0px;
+    padding: 0ps;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+a {  
+    text-decoration: none;
+}
+
+
+/* Layout*/
+
+.l-cuerpo{   
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+}
+
+.l-sobre-mi div{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 400px;
+    padding-top: 100px;
+}
+.l-sobre-mi div img {
+    width: 350px;
+    
+    
+}
+.l-sobre-mi div p{
+    width: 800px;
+}
+
+.l-lenguajes div img{
+    width: 100px;
+    height: 150px;
+}
+
+.card p{
+    height: 150px;
+}
+
+
+.contactos{
+    height: 500px;
+}
+
+.contacto-contenedor{
+
+    width: 500px;
+    height: 400px;
+    margin: auto;
+    padding: auto;
+
+}
+
+footer{
+    height: 100px;
+    padding: 0px 0px;
+    justify-content: space-evenly;
+}
+
+
+
+/* Module*/
+
+.btn{
+    margin: 15px;
+}
+
+.btn-form{
+    height: 40px;
+    width: 70px;
+    border-radius: 5px;
+}
+
+
+
+/*State*/
+
+
+
+
+
+/*Theme*/
+
+.titulo-h1{
+    color: white;
+}
+
+.titulos-h2{
+    color: white;
+}
+.parrafo-principal{
+    color: white;
+
+}
+.iconos-menu {
+    
+    color: black;
+}
+
+.contactos h2 {
+    color: rgb(0, 0, 0);
+
+}
+.contacto-contenedor{
+    background-color: rgb(238, 16, 16);
+    border: 3px solid black;
+}
+
+.color-iconos-redes{
+    color: white;
+}

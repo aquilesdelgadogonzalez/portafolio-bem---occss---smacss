@@ -1,0 +1,37 @@
+
+
+.cuerpo{
+    background-color: rgb(0, 16, 244);
+    
+
+}
+.titulo-h1{
+    color: white;
+}
+
+.titulos-h2{
+    color: white;
+}
+.parrafo-principal{
+    color: white;
+
+}
+.iconos-menu {
+    
+    color: black;
+}
+
+.contactos h2 {
+    color: rgb(0, 0, 0);
+
+}
+.contacto-contenedor{
+    background-color: rgb(238, 16, 16);
+    border: 3px solid black;
+
+
+}
+
+.color-iconos-redes{
+    color: white;
+}
